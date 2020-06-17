@@ -1,7 +1,29 @@
 # config.json
 
 Use the config.json to set configurations relating to your redcap project.
-The various configurations can be set as you desired.
+The various configurations can be set as you desired.`
+
+### Example config.json file
+```
+{
+    "bids_root": "/path/to/bids/root",
+    "records"  : "",
+    "events": {
+        "event_1_arm_1" : "ses-t0"
+    },
+    "forms": {
+        "anxiety_sensitivity_index_asi3" : {
+            "label": "asi3"
+        },
+        "overall_anxiety_severity_and_impairment_scale_oasi": {
+            "label": "oasis"
+        },
+        "inbody_test": {
+            "label": "inbody"
+        },
+    }
+}
+```
 
 ## "bids_root"
 Setting this is where the script will store your output files.
