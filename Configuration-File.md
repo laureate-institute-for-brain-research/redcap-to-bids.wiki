@@ -43,3 +43,32 @@ These records should match what is stored in the redcap project.
  `"records"  : "",`,
  then it will export all subjects.**
 
+## "events"
+Events in the redcap project where it will only export.
+
+```
+"events": {
+        "event_1_arm_1" : "ses-t0"
+    }
+```
+Each event's key is the **redcap_event_name**.
+
+## "forms"
+The instrument id in the redcap project.
+```
+"forms": {
+        "anxiety_sensitivity_index_asi3" : {
+            "label": "asi3"
+        },
+        "overall_anxiety_severity_and_impairment_scale_oasi": {
+            "label": "oasis"
+        },
+        "inbody_test": {
+            "label": "inbody"
+        },
+    }
+```
+Each element is the unique forms id on the redcap project.
+And Element can have a "label" element that corresponds to how it will be saved in the phenotype directory.
+e.g label of "asi3" will be saved under `/phenotype/asi3.tsv` and the side car as: `/phenotype/asi3.json`
+
