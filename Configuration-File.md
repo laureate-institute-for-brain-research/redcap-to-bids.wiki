@@ -73,3 +73,7 @@ And Element can have a "label" element that corresponds to how it will be saved 
 e.g label of "asi3" will be saved under `/phenotype/asi3.tsv` and the side car as: `/phenotype/asi3.json`
 
 If it does not have a label, the original unique form id will be used.
+
+**If forms is blank:**:
+e.g. `"forms": ""` than, it will export all forms in the redcap project. 
+Labels will be the unqiue name and MeasurementToolMetadata Description will be the Instrument Name
