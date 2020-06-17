@@ -72,3 +72,4 @@ Each element is the unique forms id on the redcap project.
 And Element can have a "label" element that corresponds to how it will be saved in the phenotype directory.
 e.g label of "asi3" will be saved under `/phenotype/asi3.tsv` and the side car as: `/phenotype/asi3.json`
 
+If it does not have a label, the original unique form id will be used.
