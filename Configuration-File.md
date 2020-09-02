@@ -52,6 +52,9 @@ Events in the redcap project where it will only export.
     }
 ```
 Each event's key is the **redcap_event_name**.
+The value of the events is the session directory for bids output.
+
+For example, all event_1_arm_1 related redcap event will be placed under 'ses-t0' directory in the bids dataset.
 
 ## "forms"
 The instrument id in the redcap project.
